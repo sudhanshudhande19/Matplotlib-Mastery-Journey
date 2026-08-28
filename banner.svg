@@ -1,0 +1,82 @@
+<svg viewBox="0 0 1200 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#0a0f14"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+    <linearGradient id="barGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#4ade80"/>
+      <stop offset="100%" stop-color="#166534"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="300" fill="url(#bg)"/>
+
+  <!-- decorative grid lines -->
+  <g stroke="#1f2933" stroke-width="1">
+    <line x1="0" y1="60" x2="1200" y2="60"/>
+    <line x1="0" y1="120" x2="1200" y2="120"/>
+    <line x1="0" y1="180" x2="1200" y2="180"/>
+    <line x1="0" y1="240" x2="1200" y2="240"/>
+  </g>
+
+  <!-- left side: bar chart silhouette -->
+  <g opacity="0.85">
+    <rect x="60"  y="210" width="26" height="60" fill="url(#barGrad)"/>
+    <rect x="96"  y="180" width="26" height="90" fill="url(#barGrad)"/>
+    <rect x="132" y="150" width="26" height="120" fill="url(#barGrad)"/>
+    <rect x="168" y="195" width="26" height="75" fill="url(#barGrad)"/>
+    <rect x="204" y="130" width="26" height="140" fill="url(#barGrad)"/>
+    <rect x="240" y="165" width="26" height="105" fill="url(#barGrad)"/>
+  </g>
+
+  <!-- line plot over bars -->
+  <polyline points="60,240 96,200 132,175 168,220 204,150 240,190 276,140"
+            fill="none" stroke="#38bdf8" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+  <g fill="#38bdf8">
+    <circle cx="60" cy="240" r="4"/>
+    <circle cx="96" cy="200" r="4"/>
+    <circle cx="132" cy="175" r="4"/>
+    <circle cx="168" cy="220" r="4"/>
+    <circle cx="204" cy="150" r="4"/>
+    <circle cx="240" cy="190" r="4"/>
+    <circle cx="276" cy="140" r="4"/>
+  </g>
+
+  <!-- scatter cluster -->
+  <g fill="#facc15" opacity="0.8">
+    <circle cx="330" cy="200" r="4"/>
+    <circle cx="345" cy="180" r="3"/>
+    <circle cx="360" cy="215" r="5"/>
+    <circle cx="375" cy="190" r="3"/>
+    <circle cx="355" cy="230" r="4"/>
+    <circle cx="320" cy="225" r="3"/>
+  </g>
+
+  <!-- center title -->
+  <text x="600" y="130" font-family="Verdana, Arial, sans-serif" font-size="46" font-weight="bold"
+        fill="url(#glow)" text-anchor="middle">Matplotlib Mastery Journey</text>
+  <text x="600" y="170" font-family="Verdana, Arial, sans-serif" font-size="18"
+        fill="#9ca3af" text-anchor="middle">Learn • Practice • Visualize • Build Projects • Push to GitHub</text>
+  <text x="600" y="200" font-family="Verdana, Arial, sans-serif" font-size="15"
+        fill="#6b7280" text-anchor="middle">Beginner → Advanced Matplotlib Roadmap for Data Science &amp; AI</text>
+
+  <!-- right side: pie chart -->
+  <g transform="translate(1000,150)">
+    <circle r="60" fill="#111827" stroke="#1f2933" stroke-width="2"/>
+    <path d="M0,0 L0,-60 A60,60 0 0,1 51.9,-30 Z" fill="#22c55e"/>
+    <path d="M0,0 L51.9,-30 A60,60 0 0,1 51.9,30 Z" fill="#38bdf8"/>
+    <path d="M0,0 L51.9,30 A60,60 0 0,1 -30,51.9 Z" fill="#facc15"/>
+    <path d="M0,0 L-30,51.9 A60,60 0 0,1 0,-60 Z" fill="#374151"/>
+  </g>
+
+  <!-- glowing rings top right corner, echoing dashboard style -->
+  <g transform="translate(1120,60)" opacity="0.5">
+    <circle r="28" fill="none" stroke="#22c55e" stroke-width="3"/>
+    <circle r="18" fill="none" stroke="#38bdf8" stroke-width="2"/>
+  </g>
+</svg>
