@@ -149,7 +149,8 @@ Day1/
 ### 🖋️ Day 1 — Matplotlib Interface
 
 **Sudhanshu Dhande**
-*B.Tech CSE (AI & ML) | Dr. Babasaheb Ambedkar Technological University, Lonere*
+
+*B.Tech  (AI & ML) | Dr. Babasaheb Ambedkar Technological University, Lonere*
 
 ⬅️ [Back to Main Roadmap](../README.md)
 
