@@ -1,1 +1,0 @@
-plt.savefig("Day3/Output/Day3_q6.png", dpi=150, bbox_inches="tight")
