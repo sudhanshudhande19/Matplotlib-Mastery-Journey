@@ -9,6 +9,6 @@ color =['skyblue','red','pink','green']
 
 plt.pie(budget,colors=color,autopct='%1.1f%%',wedgeprops={'edgecolor' :'blue','linewidth' :2,'linestyle' :'-.'})
 plt.title('Daily activities ')
-plt.savefig("Day4/Output/Day4_q8.png", dpi=190, bbox_inches="tight")
+plt.savefig("Day4/Output/Day4_q18.png", dpi=190, bbox_inches="tight")
 plt.legend(monthly)
 plt.show()

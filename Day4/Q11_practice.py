@@ -7,5 +7,5 @@ marks = [80,90,60,55]
 
 plt.pie(marks, labels=subj)
 plt.title('share of 4 mobile brands.')
-plt.savefig("Day4/Output/Day4_q1.png", dpi=190, bbox_inches="tight")
+plt.savefig("Day4/Output/Day4_q11.png", dpi=190, bbox_inches="tight")
 plt.show()

@@ -8,5 +8,5 @@ color =['skyblue','red','pink','green']
 
 plt.pie(budget, labels=monthly,colors=color,autopct='%1.1f%%',wedgeprops={'edgecolor' :'black','linewidth' :2,'linestyle' :'-.'},shadow=True,startangle=140)
 plt.title('Daily  time-tracking activities ')
-plt.savefig("Day4/Output/Day4_q7.png", dpi=190, bbox_inches="tight")
+plt.savefig("Day4/Output/Day4_q17.png", dpi=190, bbox_inches="tight")
 plt.show()

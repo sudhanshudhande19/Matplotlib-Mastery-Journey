@@ -7,5 +7,5 @@ vote = [100000,200000,55000,67000,42000]
 
 plt.pie(vote, labels=parties,autopct='%1.1f%%',wedgeprops={'edgecolor' :'black','linewidth' :1,'linestyle' :'-.'})
 plt.title('vote share of 5 political parties')
-plt.savefig("Day4/Output/Day4_q9.png", dpi=190, bbox_inches="tight")
+plt.savefig("Day4/Output/Day4_q19.png", dpi=190, bbox_inches="tight")
 plt.show()

@@ -6,5 +6,5 @@ budget = [10000,1200,3000,4000]
 
 plt.pie(budget, labels=monthly,autopct='%1.1f%%')
 plt.title('Monthly Budget ')
-plt.savefig("Day4/Output/Day4_q4.png", dpi=190, bbox_inches="tight")
+plt.savefig("Day4/Output/Day4_q14.png", dpi=190, bbox_inches="tight")
 plt.show()

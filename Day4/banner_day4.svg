@@ -1,0 +1,76 @@
+<svg viewBox="0 0 1200 260" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg4" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#0a0f14"/>
+    </linearGradient>
+    <linearGradient id="glow4" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#22c55e"/>
+      <stop offset="100%" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1200" height="260" fill="url(#bg4)"/>
+
+  <!-- subtle grid -->
+  <g stroke="#1f2933" stroke-width="1">
+    <line x1="0" y1="60" x2="1200" y2="60"/>
+    <line x1="0" y1="120" x2="1200" y2="120"/>
+    <line x1="0" y1="180" x2="1200" y2="180"/>
+    <line x1="0" y1="240" x2="1200" y2="240"/>
+  </g>
+
+  <!-- LEFT: animated / moving scatter cluster -->
+  <g>
+    <circle cx="120" cy="150" r="6" fill="#38bdf8">
+      <animate attributeName="cy" values="150;130;150" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0.4;0.9" dur="3s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="160" cy="110" r="5" fill="#22c55e">
+      <animate attributeName="cy" values="110;135;110" dur="2.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0.5;0.9" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="200" cy="170" r="7" fill="#facc15">
+      <animate attributeName="cy" values="170;145;170" dur="3.6s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.9;0.5;0.9" dur="3.6s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="90" cy="190" r="4" fill="#a78bfa">
+      <animate attributeName="cy" values="190;165;190" dur="2.8s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="240" cy="130" r="5" fill="#f87171">
+      <animate attributeName="cy" values="130;155;130" dur="3.2s" repeatCount="indefinite"/>
+    </circle>
+    <circle cx="60" cy="120" r="4" fill="#38bdf8">
+      <animate attributeName="cy" values="120;100;120" dur="2.6s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+
+  <!-- CENTER TITLE -->
+  <text x="600" y="115" font-family="Verdana, Arial, sans-serif" font-size="42" font-weight="bold"
+        fill="url(#glow4)" text-anchor="middle">Day 4 — Scatter &amp; Pie Charts</text>
+  <text x="600" y="150" font-family="Verdana, Arial, sans-serif" font-size="16"
+        fill="#9ca3af" text-anchor="middle">Relationships • Correlations • Proportions • Real-World Data</text>
+
+  <!-- pulsing accent ring under the title -->
+  <circle cx="600" cy="185" r="4" fill="#22c55e">
+    <animate attributeName="r" values="4;9;4" dur="2s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="1;0.2;1" dur="2s" repeatCount="indefinite"/>
+  </circle>
+
+  <!-- RIGHT: animated / rotating pie chart -->
+  <g transform="translate(1030,130)">
+    <g>
+      <animateTransform attributeName="transform" type="rotate" from="0 0 0" to="360 0 0" dur="18s" repeatCount="indefinite"/>
+      <circle r="65" fill="#111827" stroke="#1f2933" stroke-width="2"/>
+      <path d="M0,0 L0,-65 A65,65 0 0,1 56.3,-32.5 Z" fill="#22c55e"/>
+      <path d="M0,0 L56.3,-32.5 A65,65 0 0,1 56.3,32.5 Z" fill="#38bdf8"/>
+      <path d="M0,0 L56.3,32.5 A65,65 0 0,1 -32.5,56.3 Z" fill="#facc15"/>
+      <path d="M0,0 L-32.5,56.3 A65,65 0 0,1 0,-65 Z" fill="#a78bfa"/>
+    </g>
+    <!-- glow ring pulse around pie -->
+    <circle r="65" fill="none" stroke="#22c55e" stroke-width="2" opacity="0.5">
+      <animate attributeName="r" values="65;78;65" dur="3s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.5;0;0.5" dur="3s" repeatCount="indefinite"/>
+    </circle>
+  </g>
+</svg>
