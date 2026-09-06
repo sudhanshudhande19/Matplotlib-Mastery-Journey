@@ -5,7 +5,7 @@
 # 📊 Matplotlib Mastery Journey
 
 ![Python Visualization](https://img.shields.io/badge/Python%20Visualization-1f6f43?style=for-the-badge)
-![8-Day Learning Challenge](https://img.shields.io/badge/8--Day%20Learning%20Challenge-1a5fb4?style=for-the-badge)
+![9-Day Learning Challenge](https://img.shields.io/badge/9--Day%20Learning%20Challenge-1a5fb4?style=for-the-badge)
 
 **📈 Learn • Practice • Visualize • Build Projects • Push to GitHub**
 
@@ -55,7 +55,8 @@
 | [Day 5](#-day-5--subplots--figure-management) | Subplots & Figure Management | Multiple Plots, Grid Layouts |
 | [Day 6](#-day-6--styling-annotations--ticks) | Styling, Annotations & Ticks | Presentation-Ready Plots |
 | [Day 7](#-day-7--object-oriented-api--saving-figures) | Object-Oriented API | fig/ax Approach, Saving Figures |
-| [Day 8](#-day-8--mini-project) | Mini Project | Real Dataset Visualization |
+| [Day 8](#-day-8--stack-plot) | Stack Plot | Layered Area Charts Over Time |
+| [Day 9](#-day-9--mini-project) | Mini Project | Real Dataset Visualization |
 
 ---
 
@@ -207,11 +208,33 @@ Move from the simple pyplot style to the more powerful object-oriented approach.
 
 ---
 
-### ![Day 8](https://img.shields.io/badge/Day-8-2ea44f?style=flat-square) Day 8 — Mini Project
+### ![Day 8](https://img.shields.io/badge/Day-8-2ea44f?style=flat-square) Day 8 — Stack Plot
+
+Visualize how multiple categories combine and evolve together over time using layered area charts.
+
+<p align="center"><img src="./charts/day8_chart.png" width="600" alt="Day 8 - Stack Plot"></p>
+
+**Theory:**
+- A stack plot (`plt.stackplot()`) shows multiple data series stacked on top of one another, where the total height at any point represents the combined sum of all series.
+- It's especially useful for time-series data where both individual contributions and the overall trend/total matter.
+- Unlike a stacked bar chart (discrete categories), a stack plot shows continuous, layered area over a continuous axis like time.
+
+**Key Concepts:**
+- **`plt.stackplot(x, y1, y2, y3, labels=[...])`**: The core function — accepts multiple y-series stacked in the order provided.
+- **Colors**: Passed via the `colors` parameter as a list, one per layer.
+- **Legend**: Since `stackplot()` labels aren't always shown by default in a legend automatically, `labels=[...]` combined with `ax.legend()` is used to display them.
+- **`baseline` parameter**: Controls how the stack is anchored — `'zero'` (default), `'wiggle'`, or `'sym'` — changing the visual shape of the stack.
+- **Stack Plot vs Stacked Bar Chart**: Stack plots are for continuous/trend data; stacked bar charts are for discrete categories.
+
+**Practice Focus:** Visualize a company's revenue breakdown by product line over several quarters, or a personal time/expense breakdown over a period, using a stack plot.
+
+---
+
+### ![Day 9](https://img.shields.io/badge/Day-9-2ea44f?style=flat-square) Day 9 — Mini Project
 
 Apply everything learned to a real-world dataset.
 
-<p align="center"><img src="./charts/day8_chart.png" width="650" alt="Day 8 - Mini Project Dashboard"></p>
+<p align="center"><img src="./charts/day9_chart.png" width="650" alt="Day 9 - Mini Project Dashboard"></p>
 
 **Theory:**
 - The final step of learning any visualization library is applying it to a real dataset — this consolidates everything learned into a practical, portfolio-worthy piece of work.
@@ -254,7 +277,10 @@ matplotlib-mastery-journey/
 ├── day7/
 │   ├── day7_practice.py
 │   └── README.md
-├── day8-mini-project/
+├── day8-stack-plot/
+│   ├── day8_practice.py
+│   └── README.md
+├── day9-mini-project/
 │   ├── project.py
 │   ├── output_figures/
 │   └── README.md
@@ -266,7 +292,8 @@ matplotlib-mastery-journey/
 │   ├── day5_chart.png
 │   ├── day6_chart.png
 │   ├── day7_chart.png
-│   └── day8_chart.png
+│   ├── day8_chart.png
+│   └── day9_chart.png
 ├── banner.svg
 └── README.md   ← (this file)
 ```
