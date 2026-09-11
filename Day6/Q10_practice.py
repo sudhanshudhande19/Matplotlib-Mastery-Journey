@@ -52,4 +52,5 @@ ax.set_ylabel("Savings (₹ thousands)")
 
 plt.tight_layout()
 plt.savefig("Day6/Output/Day6_q10.png", dpi=190, bbox_inches="tight")
-plt.show()
+plt.close()
+print("Q10 done")

@@ -31,4 +31,5 @@ plt.xticks(x,store,rotation=45)
 plt.legend()
 
 plt.savefig("Day6/Output/Day6_q7.png", dpi=190, bbox_inches="tight")
-plt.show()
+plt.close()
+print("Q7 done")

@@ -55,4 +55,5 @@ ax.grid(alpha=0.3, linestyle="--")
 
 plt.tight_layout()
 plt.savefig("Day6/Output/Day6_q9.png", dpi=190, bbox_inches="tight")
-plt.show()
+plt.close()
+print("Q9 done")

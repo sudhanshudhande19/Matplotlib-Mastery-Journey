@@ -25,7 +25,9 @@ plt.ylabel('Runs')
 plt.legend()
 plt.grid(True)
 plt.savefig("Day6/Output/Day6_q3_1.png", dpi=190, bbox_inches="tight")
-plt.show()
+plt.close()
+print("Q3.1 done")
+
 
 #-------------------------------------------------------------------
 #   without gridlines versions.
@@ -37,4 +39,5 @@ plt.xlabel('Player name')
 plt.ylabel('Runs')
 plt.legend()
 plt.savefig("Day6/Output/Day6_q3_2.png", dpi=190, bbox_inches="tight")
-plt.show()
+plt.close()
+print("Q3.2 done")
