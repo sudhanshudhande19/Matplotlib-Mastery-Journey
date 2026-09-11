@@ -12,5 +12,5 @@ plt.grid(alpha = 0.3)
 plt.legend()
 # save the output in output Folder name
 plt.savefig("Output/Day1_q5.png", dpi=150, bbox_inches="tight")
-
-plt.show()
+plt.close()
+print("Q5 done")

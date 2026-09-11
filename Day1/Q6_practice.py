@@ -15,4 +15,5 @@ plt.legend()
 plt.grid(alpha=0.3)
 
 plt.savefig("Output/Day1_q6.png", dpi=150, bbox_inches="tight")
-plt.show()
+plt.close()
+print("Q6 done")
