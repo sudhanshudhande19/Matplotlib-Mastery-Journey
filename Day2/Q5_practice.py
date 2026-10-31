@@ -2,7 +2,6 @@ import matplotlib.pyplot as plt
 
 year = [2000,2005,2010,2015,2010,2025,2030]
 sudhanshu_salary = [20000,50000,65000,40000,80000,100000,63000]
-
 Ayush_salary =[20000,42000,65420,86320,43210,50000,80000]
 
 plt.plot(year,sudhanshu_salary, color = 'red',   linewidth = 4 ,linestyle  = '-',marker ='o')

@@ -12,3 +12,4 @@ plt.title("Employee Salary ")
 
 plt.savefig("Day2/Output/Day2_q1.png", dpi=150, bbox_inches="tight")
 plt.show()
+
