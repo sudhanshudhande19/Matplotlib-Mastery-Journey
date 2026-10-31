@@ -10,6 +10,6 @@ plt.xlabel("x")
 plt.ylabel("Sin(x)")
 plt.legend()
 
-plt.savefig("Output/Day1_q3.png", dpi=150, bbox_inches="tight")
+plt.savefig("Day1/Output/Day1_q3.png", dpi=150, bbox_inches="tight")
 plt.close()
 print("Q3 done")
